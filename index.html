@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MK APPs — Folder · Pacotes de Ano Novo</title>
+<meta name="description" content="Catálogo MK APPs: Pacotes de Ano Novo com vídeos de apresentação dos sistemas. Toque e assista.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<style>
+:root{--bg:#0a0a0a;--card:#141414;--card2:#1b1b1b;--gold:#d4af37;--gold2:#f0d27a;--text:#f5f0e1;--muted:#b8b0a0;--line:#2c2c2c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 50% -100px,#2a2210 0%,var(--bg) 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 18px 48px}
+header{text-align:center;padding:18px 0 8px}
+.logo{width:96px;height:96px;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 40px rgba(212,175,55,.18)}
+.badge{display:inline-block;margin-top:16px;padding:6px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold2);font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:rgba(212,175,55,.08)}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin-top:14px}
+h1 .gold{color:var(--gold)}
+.sub{color:var(--muted);max-width:640px;margin:14px auto 0;font-size:16px;line-height:1.55}
+.versao{position:fixed;top:10px;right:12px;background:#000;border:1px solid var(--line);color:var(--gold2);font-size:11px;padding:3px 9px;border-radius:999px;z-index:5}
+.grid{display:grid;grid-template-columns:1fr;gap:26px;margin-top:34px}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.card:hover{border-color:#4a3d16}
+.videobox{position:relative;background:#000;aspect-ratio:16/9}
+.videobox video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55));border:0;cursor:pointer;width:100%}
+.play span{width:74px;height:74px;border-radius:50%;background:rgba(0,0,0,.72);border:2px solid var(--gold);color:var(--gold2);font-size:30px;display:flex;align-items:center;justify-content:center;padding-left:5px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
+.hint{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}.dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
+.body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pacote{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:23px;line-height:1.25}
+.desc{color:var(--muted);line-height:1.55;font-size:15px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+ul li{border:1px solid var(--line);background:#101010;color:var(--text);font-size:13px;padding:6px 11px;border-radius:999px}
+.btn{margin-top:auto;display:block;text-align:center;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#141414;font-weight:800;text-decoration:none;padding:14px 16px;border-radius:14px;font-size:16px}
+footer{text-align:center;color:var(--muted);margin-top:42px;line-height:1.8;font-size:15px}
+footer .gold{color:var(--gold2);font-weight:700}
+footer a{color:var(--text);text-decoration:none}
+.contatos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0 6px}
+.contatos a{border:1px solid var(--line);background:var(--card);padding:10px 16px;border-radius:999px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="versao">v1</div>
+<div class="wrap">
+  <header>
+    <img class="logo" src="./icon-192.png" alt="MK APPs">
+    <div><span class="badge">✨ Pacotes de Ano Novo</span></div>
+    <h1>Sua empresa organizada<br>desde o <span class="gold">primeiro dia do ano</span></h1>
+    <p class="sub">Chega de papel, planilha perdida e funcionário sem controle. Os sistemas <b>MK APPs</b> colocam sua empresa na palma da mão — no celular e no computador, tudo sincronizado em tempo real. <b>Toque no vídeo e veja funcionando.</b></p>
+  </header>
+  <main class="grid">
+    <article class="card">
+      <div class="videobox">
+        <video preload="none" poster="./posters/pacote1-rh.jpg" playsinline controls src="./videos/pacote1-rh.mp4"></video>
+        <button class="play" aria-label="Assistir ao vídeo do Pacote 1"><span>▶</span></button>
+        <span class="dur">2min43</span>
+      </div>
+      <div class="body">
+        <div class="pacote">Pacote de Ano Novo · 1</div>
+        <h2>Gestão de Funcionários e RH</h2>
+        <p class="desc">O pacote completo para cuidar da equipe: ponto, pagamento, materiais e prazos, tudo ligado e sincronizado.</p>
+        <ul><li>Controle de Ponto</li><li>Holerite</li><li>Almoxarifado</li><li>Controle de Experiência</li></ul>
+        <a class="btn" href="https://wa.me/5511959387109?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20MK%20APPs%20e%20quero%20saber%20mais%20do%20Pacote%201%20%E2%80%94%20Gest%C3%A3o%20de%20Funcion%C3%A1rios%20e%20RH." target="_blank" rel="noopener">Quero esse pacote</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="videobox">
+        <video preload="none" poster="./posters/pacote2-obra-maquinas.jpg" playsinline controls src="./videos/pacote2-obra-maquinas.mp4"></video>
+        <button class="play" aria-label="Assistir ao vídeo do Pacote 2"><span>▶</span></button>
+        <span class="dur">2min21</span>
+      </div>
+      <div class="body">
+        <div class="pacote">Pacote de Ano Novo · 2</div>
+        <h2>Obra e Máquinas</h2>
+        <p class="desc">Para quem toca obra e frota: veículos, medições, propostas e contratos organizados no celular e no computador.</p>
+        <ul><li>Gestão de Frota</li><li>Controle de Bota-Fora</li><li>Proposta de Locação</li><li>Controle de Medição</li><li>Assinador de PDF</li><li>Contrato de Máquina</li></ul>
+        <a class="btn" href="https://wa.me/5511959387109?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20MK%20APPs%20e%20quero%20saber%20mais%20do%20Pacote%202%20%E2%80%94%20Obra%20e%20M%C3%A1quinas." target="_blank" rel="noopener">Quero esse pacote</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="videobox">
+        <video preload="none" poster="./posters/pacote3-ead-analise-perfil.jpg" playsinline controls src="./videos/pacote3-ead-analise-perfil.mp4"></video>
+        <button class="play" aria-label="Assistir ao vídeo do Pacote 3"><span>▶</span></button>
+        <span class="dur">1min18</span>
+      </div>
+      <div class="body">
+        <div class="pacote">Pacote de Ano Novo · 3</div>
+        <h2>Treinamento e Perfil</h2>
+        <p class="desc">Dois sistemas separados no mesmo pacote: treinamento da equipe com vídeo, teste e certificado — e a análise de perfil para conhecer melhor cada candidato na entrevista.</p>
+        <ul><li>Treinamento EAD</li><li>Análise de Perfil</li></ul>
+        <a class="btn" href="https://wa.me/5511959387109?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20MK%20APPs%20e%20quero%20saber%20mais%20do%20Pacote%203%20%E2%80%94%20Treinamento%20e%20Perfil." target="_blank" rel="noopener">Quero esse pacote</a>
+      </div>
+    </article>
+  </main>
+  <p class="hint">▶ Toque em um vídeo para assistir em tela cheia</p>
+  <footer>
+    <div class="contatos">
+      <a href="https://wa.me/5511959387109" target="_blank" rel="noopener">MK · (11) 95938-7109</a>
+      <a href="https://wa.me/5511939329761" target="_blank" rel="noopener">Claudinho · (11) 93932-9761</a>
+      <a href="https://wa.me/5511948653114" target="_blank" rel="noopener">Mikael · (11) 94865-3114</a>
+    </div>
+    <div><span class="gold">MK Audiovisual</span> · CNPJ 55.815.129/0001-40</div>
+    <div><a href="mailto:audiovisualmk3@gmail.com">audiovisualmk3@gmail.com</a></div>
+    <div>Desenvolvedor: Claudinho Maceió · MK APPs</div>
+  </footer>
+</div>
+<script>
+document.querySelectorAll('.videobox').forEach(function(box){
+  var v=box.querySelector('video'), b=box.querySelector('.play'), d=box.querySelector('.dur');
+  b.addEventListener('click',function(){
+    document.querySelectorAll('video').forEach(function(o){ if(o!==v) o.pause(); });
+    b.style.display='none'; if(d) d.style.display='none';
+    v.play();
+    var fs=v.requestFullscreen||v.webkitRequestFullscreen||v.webkitEnterFullscreen;
+    if(fs){ try{ fs.call(v); }catch(e){} }
+  });
+  v.addEventListener('pause',function(){ if(!v.ended){ b.style.display='flex'; } });
+  v.addEventListener('ended',function(){ b.style.display='flex'; if(d) d.style.display='block'; });
+});
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('./sw.js').catch(function(){}); }
+</script>
+</body>
+</html>
