@@ -22,7 +22,7 @@ h1{font-size:clamp(20px,4.2dvh,40px);line-height:1.08;margin-top:clamp(4px,.8dvh
 h1 .gold{color:var(--gold)}
 .sub{color:var(--muted);max-width:620px;margin:clamp(3px,.7dvh,8px) auto 0;font-size:clamp(11px,1.9dvh,15px);line-height:1.35}
 .ouvir{margin-top:clamp(6px,1.1dvh,14px);display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#141414;font-weight:800;font-size:clamp(12px,2dvh,15px);border:0;padding:clamp(7px,1.3dvh,12px) 20px;border-radius:999px;cursor:pointer;box-shadow:0 10px 28px rgba(212,175,55,.28)}
-.grid{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(7px,1.2dvh,16px)}
+.grid{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(7px,1.2dvh,16px)}
 .card{position:relative;min-height:0;background:linear-gradient(180deg,#1a1a1a,var(--card));border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:clamp(104px,32vw,150px) 1fr;box-shadow:0 14px 38px rgba(0,0,0,.45)}
 .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);z-index:2}
 .capa{position:relative;background:#000;border:0;padding:0;cursor:pointer;display:block;width:100%;height:100%;min-height:0}
@@ -44,14 +44,14 @@ footer .gold{color:var(--gold2);font-weight:700}
 footer a{color:var(--text);text-decoration:none}
 .contatos{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-bottom:3px}
 .contatos a{border:1px solid var(--line);background:var(--card);padding:4px 10px;border-radius:999px;font-size:clamp(9.5px,1.6dvh,12.5px);white-space:nowrap}
-@media(max-width:899px){.sub,.desc{display:none}.logo{width:36px;height:36px}h1{font-size:clamp(19px,3.4dvh,26px)}h2{font-size:clamp(14px,2.4dvh,18px)}ul li{font-size:9.5px;padding:2px 6px}.btn{padding:7px 10px}}
-@media(min-width:900px){.wrap{padding:18px 22px 14px}.grid{grid-template-columns:1fr 1fr 1fr;grid-template-rows:minmax(0,1fr);gap:20px}.card{display:flex;flex-direction:column}.capa{flex:1 1 auto;min-height:0}.body{flex:0 0 auto;padding:15px 17px 17px}h1{font-size:clamp(30px,5dvh,42px)}}
+@media(max-width:899px){.sub,.desc,.badge{display:none}.logo{width:30px;height:30px}h1{font-size:clamp(17px,3dvh,23px)}h1 br{display:none}h2{font-size:clamp(13px,2.2dvh,17px)}ul li{font-size:9px;padding:1px 6px}.btn{padding:5px 10px}.ouvir{padding:6px 16px}.card{grid-template-columns:clamp(88px,26vw,120px) 1fr}footer div:last-child{display:none}.hint{display:none}}
+@media(min-width:900px){.wrap{padding:18px 22px 14px}.grid{grid-template-columns:repeat(4,1fr);grid-template-rows:minmax(0,1fr);gap:20px}.card{display:flex;flex-direction:column}.capa{flex:1 1 auto;min-height:0}.body{flex:0 0 auto;padding:15px 17px 17px}h1{font-size:clamp(30px,5dvh,42px)}}
 @media(max-height:700px){.sub{display:none}.desc{display:none}.logo{width:34px;height:34px}h1{font-size:19px}.hint{display:none}footer div:last-child{display:none}}
 @media(max-width:380px){.card{grid-template-columns:104px 1fr}.contatos a{padding:3px 7px}}
 </style>
 </head>
 <body>
-<div class="versao">v4</div>
+<div class="versao">v5</div>
 <div class="wrap">
   <header>
     <img class="logo" src="./icon-192.png" alt="MK APPs">
@@ -99,6 +99,19 @@ footer a{color:var(--text);text-decoration:none}
         <p class="desc">Dois sistemas separados: treinar a equipe e conhecer o candidato.</p>
         <ul><li>Treinamento EAD</li><li>Análise de Perfil</li></ul>
         <a class="btn" href="https://wa.me/5511959387109?text=Ol%C3%A1!%20Vi%20o%20folder%20MK%20APPs%20e%20quero%20saber%20mais%20do%20Pacote%203%20%E2%80%94%20Treinamento%20e%20Perfil." target="_blank" rel="noopener">Quero esse pacote</a>
+      </div>
+    </article>
+    <article class="card">
+      <button class="capa" type="button" data-video="./videos/launcher-empresa.mp4" aria-label="Assistir ao vídeo do MK Launcher Empresa">
+        <img src="./posters/launcher-empresa.jpg" alt="Capa do vídeo do MK Launcher Empresa">
+        <span class="dur">2min35</span>
+      </button>
+      <div class="body">
+        <div class="pacote">Pacote de Ano Novo · 4</div>
+        <h2>MK Launcher Empresa</h2>
+        <p class="desc">O celular da equipe travado só nos aplicativos liberados.</p>
+        <ul><li>Trava do celular</li><li>Só apps liberados</li><li>Funciona offline</li></ul>
+        <a class="btn" href="https://wa.me/5511959387109?text=Ol%C3%A1!%20Vi%20o%20folder%20MK%20APPs%20e%20quero%20saber%20mais%20do%20Pacote%204%20%E2%80%94%20MK%20Launcher%20Empresa." target="_blank" rel="noopener">Quero esse pacote</a>
       </div>
     </article>
   </main>
